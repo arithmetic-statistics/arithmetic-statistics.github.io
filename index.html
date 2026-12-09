@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arithmetic Statistics</title>
+<meta name="description" content="A research collaboration in arithmetic statistics. Site coming soon.">
+<meta name="robots" content="index, follow">
+
+<!-- Social preview -->
+<meta property="og:title" content="Arithmetic Statistics">
+<meta property="og:description" content="A research collaboration in arithmetic statistics. Site coming soon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arithmetic-statistics.org/">
+
+<style>
+  :root {
+    --bg:      #fbfaf7;
+    --ink:     #16151a;
+    --muted:   #5d5a63;
+    --rule:    #ddd9d0;
+    --accent:  #6b4f2a;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:     #141317;
+      --ink:    #ece9e2;
+      --muted:  #9b96a1;
+      --rule:   #2e2c33;
+      --accent: #c9a97a;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body { height: 100%; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia,
+                 ui-serif, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.5rem;
+  }
+
+  main {
+    width: 100%;
+    max-width: 33rem;
+    animation: rise .7s ease-out both;
+  }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(8px); }
+    to   { opacity: 1; transform: none; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    main { animation: none; }
+  }
+
+  .eyebrow {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .70rem;
+    font-weight: 600;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 1.5rem;
+  }
+
+  h1 {
+    font-size: clamp(2.1rem, 7vw, 3.1rem);
+    font-weight: 400;
+    line-height: 1.12;
+    letter-spacing: -.015em;
+    margin: 0 0 1.5rem;
+  }
+
+  hr {
+    border: 0;
+    border-top: 1px solid var(--rule);
+    margin: 0 0 1.5rem;
+    width: 3rem;
+  }
+
+  p {
+    margin: 0 0 1.1rem;
+    color: var(--muted);
+    text-wrap: pretty;
+  }
+
+  .lede { color: var(--ink); }
+
+  footer {
+    margin-top: 2.75rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: .83rem;
+    color: var(--muted);
+  }
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: .18em;
+    text-decoration-color: var(--rule);
+    transition: text-decoration-color .15s ease;
+  }
+
+  a:hover { text-decoration-color: var(--accent); }
+
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+</style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Coming soon</p>
+
+    <h1>Arithmetic Statistics</h1>
+
+    <hr>
+
+
+    <p class="lede">
+      A research collaboration advancing human understanding of the statistical behaviour 
+      of arithmetic
+      objects &mdash; number fields, class groups, elliptic curves, and more.
+    </p>
+
+
+  </main>
+</body>
+</html>
